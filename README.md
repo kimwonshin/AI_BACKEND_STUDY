@@ -1,0 +1,2 @@
+# AI_BACKEND_STUDY
+시작은 AI였다.
